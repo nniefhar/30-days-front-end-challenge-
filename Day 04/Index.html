@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"
+      <meta name="viewport" content="width=device-width" intial-scale="1"/>
+    <title>TS Academy form</title>
+   </head>
+  <body>
+    <form action="www.tsacademyonline.com" method="post">
+      <fieldset><legend>Login Information</legend>
+  <p><label for="Name">Name</label>
+  <input type="text" id="name" name="name" required placeholder="Name"
+  </p>
+        <p>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="email">
+        </p>
+        <p>
+        <label>Password</label>
+        <input type="password" name="password" required placeholder="xxxxxxxx">
+        </p>
+        <p>
+          <label for="Phone">Phone</label>
+          <input type="tel" id="phone" name="phone" required placeholder="+23401234567890" maxlength="13" pattern="(0-9)(14)">
+        </p>
+        <p>
+          <label for="Date of birth">Date of birth</label>
+          <input type="date" id="Date of birth" name="Date of birth"></p>
+        <p>
+          <label for="Gender">Gender</label>
+          <select id="gender" name="gender" required>
+            <option value="select option">Select option</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </p>
+        <p>
+<label>Gender</label> 
+        <input type="radio" name="Gender" value="Male">Male
+          <input type="radio" name="Gender" value"female">Female
+          </p>
+        <input type="Submit" value="Submit"
+          <p>
+          <button type="reset">Reset</button>
+      </p>
+      </fieldset>
+  </body>
